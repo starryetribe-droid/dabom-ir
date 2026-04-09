@@ -1,0 +1,5 @@
+[Slide07Market.tsx:12] Warning: text-white and bg-sky-50 on same line -> <span className="bg-sky-500 text-white px-4 py-1.5 rounded-full text-[16px] font-bold tracking-wider">
+[Slide07Market.tsx:58] Warning: text-white and bg-sky-50 on same line -> <GlassCard className="bg-sky-500 border border-sky-600 rounded-2xl shadow-md p-6 ml-4 z-30 relative text-white">
+[Slide08Target.tsx:12] Warning: text-white and bg-yellow-50 on same line -> <span className="bg-yellow-500 text-white px-4 py-1.5 rounded-full text-[16px] font-bold tracking-wider">
+[Slide10BusinessModel.tsx:133] Warning: text-white and bg-emerald-50 on same line -> <div className="absolute top-0 right-4 -translate-y-1/2 bg-emerald-500 text-white font-bold text-[11px] px-3 py-1 rounded-full shadow-md">
+[Slide13Team.tsx:63] Warning: text-white and bg-blue-50 on same line -> <div className="bg-blue-500 text-white text-[12px] px-2 py-0.5 rounded mt-1 inline-block font-bold">임상 개발 CTO</div>

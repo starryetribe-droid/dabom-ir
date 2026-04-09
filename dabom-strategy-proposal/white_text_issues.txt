@@ -1,0 +1,4 @@
+[Slide07Market.tsx:12] <span className="bg-sky-500 text-white px-4 py-1.5 rounded-full text-[16px] font-bold tracking-wider">
+[Slide07Market.tsx:58] <GlassCard className="bg-sky-500 border border-sky-600 rounded-2xl shadow-md p-6 ml-4 z-30 relative text-white">
+[Slide08Target.tsx:12] <span className="bg-yellow-500 text-white px-4 py-1.5 rounded-full text-[16px] font-bold tracking-wider">
+[Slide15Closing.tsx:78] <div className="text-[32px] font-black text-white tracking-widest bg-clip-text text-transparent bg-gradient-to-r from-yellow-300 via-yellow-100 to-white mb-2">

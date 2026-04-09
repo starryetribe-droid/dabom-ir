@@ -1,0 +1,39 @@
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   App.tsx
+	modified:   components/Navigation/LNB.tsx
+	modified:   components/sections/SectionWrapper.tsx
+	modified:   package-lock.json
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	components/sections/Slide01Introduction.tsx
+	components/sections/Slide02Problem.tsx
+	components/sections/Slide03Solution.tsx
+	components/sections/Slide04Product.tsx
+	components/sections/Slide05Evidence.tsx
+	components/sections/Slide06Technology.tsx
+	components/sections/Slide07Market.tsx
+	components/sections/Slide08Target.tsx
+	components/sections/Slide09Competition.tsx
+	components/sections/Slide10BusinessModel.tsx
+	components/sections/Slide11Traction.tsx
+	components/sections/Slide12Roadmap.tsx
+	components/sections/Slide13Team.tsx
+	components/sections/Slide14Funding.tsx
+	components/sections/Slide15Closing.tsx
+	debug.txt
+	find_white_text.cjs
+	find_white_text2.cjs
+	out.txt
+	scan_white.cjs
+	shrink_for_single_screen.cjs
+	status.txt
+	update_text_sizes.cjs
+	white_text_issues.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")

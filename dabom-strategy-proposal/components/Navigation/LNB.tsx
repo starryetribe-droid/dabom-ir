@@ -9,66 +9,23 @@ interface MenuItem {
 
 const menuData: MenuItem[] = [
     {
-        title: "Pages",
+        title: "Presentation Slides",
         children: [
-            {
-                title: "Part 0. 브랜드 스토리 및 개요",
-                children: [
-                    { title: "Overview", id: "overview" },
-                    { title: "Brand Story", id: "brand-story" },
-                    { title: "Brand Concept", id: "brand-concept" },
-                ]
-            },
-            {
-                title: "Part 1. 과학·전문적 케어",
-                children: [
-                    { title: "전문 교수진", id: "expertise-professors" },
-                    { title: "전문성 소개", id: "expertise" },
-                    { title: "임상 실험 결과", id: "clinical-test-result" },
-                ]
-            },
-            {
-                title: "Part 2. 서비스 상세",
-                children: [
-                    { title: "자서전적 기억 훈련", id: "autobiographical-memory" },
-                    { title: "서비스 시나리오", id: "autobiographical-memory-scenario" },
-                    { title: "임상 근거", id: "clinical-evidence" },
-                    { title: "마음 건강 검진", id: "mental-health-checkup" },
-                    { title: "상호 상관관계", id: "bidirectional-correlation" },
-                    { title: "브레인 피트니스", id: "brain-fitness" },
-                    { title: "게이미피케이션", id: "gamification" },
-                ]
-            },
-            {
-                title: "Part 3. KB골든라이프와 다봄의 만남",
-                children: [
-                    { title: "핵심 서비스 결합", id: "core-service" },
-                    { title: "가치 제안", id: "value-proposition" },
-                    { title: "경쟁사 분석", id: "competitor-analysis" },
-                ]
-            },
-            {
-                title: "Section 1. 통합 라이프케어 전략",
-                children: [
-                    { title: "Health-On 연계", id: "health-on" },
-                    { title: "Pension-On 연계", id: "knowledge-pension-on" },
-                    { title: "Village-On 연계", id: "care-village-on" },
-                ]
-            },
-            {
-                title: "Section 2. 플랫폼 활성화 전략",
-                children: [
-                    { title: "리텐션 전략", id: "retention-strategy" },
-                    { title: "리워드 에코시스템", id: "reward-ecosystem" },
-                ]
-            },
-            {
-                title: "기타",
-                children: [
-                    { title: "도입 유연성", id: "integration-flexibility" },
-                    { title: "클로징 메시지", id: "closing-message" },
-                ]
-            }
+            { title: "01. 회사 개요", id: "slide01-introduction" },
+            { title: "02. 서비스 시작 동기", id: "slide02-problem" },
+            { title: "03. 과학적 근거", id: "slide03-solution" },
+            { title: "04. 서비스 구성 & UX", id: "slide04-product" },
+            { title: "05. RCT 임상 검증", id: "slide05-evidence" },
+            { title: "06. 핵심 기술 & IP", id: "slide06-technology" },
+            { title: "07. 시장 규모", id: "slide07-market" },
+            { title: "08. 목표 고객", id: "slide08-target" },
+            { title: "09. 경쟁 분석", id: "slide09-competition" },
+            { title: "10. 수익 구조", id: "slide10-business-model" },
+            { title: "11. 사업화 성과", id: "slide11-traction" },
+            { title: "12. 사업화 전략", id: "slide12-roadmap" },
+            { title: "13. 대표자 및 팀 역량", id: "slide13-team" },
+            { title: "14. 자금 운용 계획", id: "slide14-funding" },
+            { title: "15. 투자 제안", id: "slide15-closing" }
         ]
     }
 ];

@@ -14,7 +14,7 @@ export const SectionWrapper: React.FC<SectionWrapperProps> = ({ id, children, cl
   useEffect(() => {
     const handleResize = () => {
       const scaleX = window.innerWidth / 1770;
-      const scaleY = window.innerHeight / 940;
+      const scaleY = window.innerHeight / 1060;
       // 0.95 gives a 5% safety margin so nothing hits the very edge
       setScale(Math.min(scaleX, scaleY) * 0.95);
     };
@@ -31,7 +31,7 @@ export const SectionWrapper: React.FC<SectionWrapperProps> = ({ id, children, cl
       <div
         style={{
           width: '1770px',
-          height: '940px',
+          height: '1060px',
           transform: `scale(${scale})`,
           transformOrigin: 'center center',
           flexShrink: 0
